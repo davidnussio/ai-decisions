@@ -84,6 +84,19 @@ After updating the source of truth, regenerate all detected agent files by readi
 > Auto-generated from `.ai/decisions/`. Do not edit manually.
 > Last updated: YYYY-MM-DD
 
+## How to use this context
+
+Before starting any task in this project, read the canonical decision files to get the latest context:
+
+- `.ai/decisions/patterns.md`
+- `.ai/decisions/tech-stack.md`
+- `.ai/decisions/ui-components.md`
+- `.ai/decisions/conventions.md`
+- `.ai/decisions/recurring-tasks.md`
+- `.ai/decisions/build.md`
+
+The content is also synced inline below as a quick reference snapshot.
+
 ## Patterns
 {content from patterns.md}
 
@@ -115,6 +128,8 @@ description: {Category} decisions for this project
 
 # {Category}
 
+> Source: `.ai/decisions/{category}.md` — read that file for the latest version.
+
 {content from category file}
 ```
 
@@ -128,6 +143,8 @@ alwaysApply: true
 
 # {Category}
 
+> Source: `.ai/decisions/{category}.md` — read that file for the latest version.
+
 {content from category file}
 ```
 
@@ -138,7 +155,7 @@ Merge all categories into one file:
 ```markdown
 # Project AI Instructions
 
-> Auto-generated from `.ai/decisions/`.
+> Auto-generated from `.ai/decisions/`. Read the files in `.ai/decisions/` for the latest canonical version.
 
 ## Patterns
 ...
